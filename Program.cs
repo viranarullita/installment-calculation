@@ -8,7 +8,6 @@ namespace Angsuran
         {
             Console.WriteLine("Aplikasi Perhitungan Angsuran\n");
 
-            // Input dari user
             Console.Write("Input OTR (contoh: 240000000) = ");
             double otr = Convert.ToDouble(Console.ReadLine());
 
